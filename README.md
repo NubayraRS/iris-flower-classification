@@ -1,2 +1,3 @@
 # Iris Flower Classification
-This project classifies iris flowers based on their measurements.
+
+This project uses K-Nearest Neighbors (KNN) to classify iris flowers based on their measurements.
